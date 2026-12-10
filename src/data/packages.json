@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Goa Beach Package",
+    "duration": "3 Days / 2 Nights",
+    "days": 3,
+    "price": 8000,
+    "destination": "Goa",
+    "description": "Enjoy Goa's beaches, local food, and beautiful sunsets.",
+    "highlights": [
+      "Baga Beach",
+      "Fort Aguada",
+      "Local sightseeing"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Manali Mountain Package",
+    "duration": "5 Days / 4 Nights",
+    "days": 5,
+    "price": 12000,
+    "destination": "Manali",
+    "description": "Explore mountain views, Solang Valley, and local attractions.",
+    "highlights": [
+      "Solang Valley",
+      "Hadimba Temple",
+      "Mountain sightseeing"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Kerala Nature Package",
+    "duration": "4 Days / 3 Nights",
+    "days": 4,
+    "price": 10000,
+    "destination": "Kerala",
+    "description": "Experience peaceful backwaters, greenery, and nature.",
+    "highlights": [
+      "Alleppey backwaters",
+      "Munnar",
+      "Nature sightseeing"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Jaipur Heritage Package",
+    "duration": "2 Days / 1 Night",
+    "days": 2,
+    "price": 6000,
+    "destination": "Jaipur",
+    "description": "Discover Jaipur's historic forts, palaces, and local culture.",
+    "highlights": [
+      "Amber Fort",
+      "Hawa Mahal",
+      "City Palace"
+    ]
+  }
+]

@@ -1,0 +1,84 @@
+
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "location": "Goa, India",
+    "description": "Goa is famous for its beautiful beaches, nightlife, Portuguese architecture and delicious seafood.",
+    "price": 8000,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+    "category": "Beach",
+    "attractions": [
+      "Baga Beach",
+      "Calangute Beach",
+      "Fort Aguada",
+      "Dudhsagar Waterfalls"
+    ],
+    "bestTime": "November to February",
+    "budget": "₹8,000 - ₹12,000 per person",
+    "travelInfo": "Goa is accessible by flight, train and bus."
+  },
+  {
+    "id": 2,
+    "name": "Manali",
+    "location": "Himachal Pradesh, India",
+    "description": "Manali is a beautiful hill station known for snow-covered mountains, valleys and adventure activities.",
+    "price": 12000,
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+    "category": "Mountain",
+    "attractions": [
+      "Solang Valley",
+      "Rohtang Pass",
+      "Hadimba Temple",
+      "Old Manali"
+    ],
+    "bestTime": "March to June and December to February",
+    "budget": "₹12,000 - ₹18,000 per person",
+    "travelInfo": "Reach Manali by bus or taxi from Chandigarh or Delhi."
+  },
+  {
+    "id": 3,
+    "name": "Kerala",
+    "location": "Kerala, India",
+    "description": "Kerala is known for its backwaters, green landscapes, beaches and peaceful hill stations.",
+    "price": 10000,
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+    "category": "Nature",
+    "attractions": [
+      "Alleppey Backwaters",
+      "Munnar",
+      "Kovalam Beach",
+      "Thekkady"
+    ],
+    "bestTime": "September to March",
+    "budget": "₹10,000 - ₹15,000 per person",
+    "travelInfo": "Kerala is accessible by flight, train and bus."
+  },
+  {
+    "id": 4,
+    "name": "Jaipur",
+    "location": "Rajasthan, India",
+    "description": "Jaipur, the Pink City, is famous for royal palaces, forts, traditional markets and rich culture.",
+    "price": 9000,
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+    "category": "Historical",
+    "attractions": [
+      "Hawa Mahal",
+      "Amber Fort",
+      "City Palace",
+      "Jantar Mantar"
+    ],
+    "bestTime": "October to March",
+    "budget": "₹9,000 - ₹14,000 per person",
+    "travelInfo": "Jaipur is accessible by flight, train and bus."
+  },
+  {
+  "id": 5,
+  "name": "Mumbai",
+  "location": "Maharashtra, India",
+  "description": "Explore the Gateway of India and the city's attractions.",
+  "price": 7000,
+  "category": "Historical",
+  "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f"
+}
+]
