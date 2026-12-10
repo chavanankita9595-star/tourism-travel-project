@@ -1,16 +1,93 @@
-# React + Vite
+# 🌍 Tourism & Travel Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
+Tourism & Travel is a responsive web application developed using React. It helps users explore travel destinations, view tour packages, add favorite destinations, and submit travel inquiries.
 
-Currently, two official plugins are available:
+## ✨ Features
+- Explore popular travel destinations.
+- Search destinations by name.
+- Filter destinations by category and budget.
+- View destination details.
+- Browse tour packages.
+- Filter and sort packages.
+- Add and remove favorite destinations.
+- Save favorites using Local Storage.
+- Submit travel inquiries with form validation.
+- Responsive design for mobile, tablet, and desktop.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router DOM
+- JSON
+- Browser Local Storage
+- Vite
 
-## React Compiler
+## 📂 Project Setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 1. Clone the Repository
+```bash
+git clone https://github.com/chavanankita9595-star/tourism-travel-project.git
+```
 
-## Expanding the ESLint configuration
+### 2. Open Project Folder
+```bash
+cd tourism-travel22
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 3. Install Dependencies
+```bash
+npm install
+```
+
+### 4. Run the Project
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal, usually `http://localhost:5173/`.
+
+## 📁 Project Structure
+```text
+src/
+├── components/
+├── Pages/
+├── data/
+├── assets/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## 💾 Data Storage
+This project uses local JSON files for destination and package information. Favorites are stored in browser Local Storage.
+
+**Note:** This is a frontend project. It does not currently use a backend, database server, or live API.
+
+## 📸 Screenshots
+Project screenshots will be added in the `screenshots` folder.
+## 📸 Project Screenshots
+
+### 🏠 Home Page
+![Home Page](screenshots/home.png)
+
+### 🌍 Destinations Page
+![Destinations](screenshots/destinations.png)
+
+### 📍 Destination Details
+![Destination Details](screenshots/details.png)
+
+### 🎒 Tour Packages
+![Tour Packages](screenshots/packages.png)
+
+### ❤️ Favorites Page
+![Favorites](screenshots/favorites.png)
+
+## 👩‍💻 Author
+Ankita Chavan
+
+## 📜 License
+This project is created for educational purposes.
